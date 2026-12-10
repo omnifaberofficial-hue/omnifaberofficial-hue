@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/omnifaber-logo.png" alt="OMNIFABER Logo" width="180" />
+  <img src="assets/omnifaber-banner.jpg" alt="OMNIFABER — Engineering Intelligence. Building What's Next." width="100%" />
 </p>
 
 <h1 align="center">OMNIFABER</h1>
@@ -22,10 +22,6 @@
   <a href="mailto:omnifaber.official@gmail.com">
     <img src="https://img.shields.io/badge/Contact-omnifaber.official%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=white" alt="Email OMNIFABER" />
   </a>
-</p>
-
-<p align="center">
-  <img src="assets/omnifaber-banner.jpg" alt="OMNIFABER — Engineering Intelligence. Building What's Next." width="100%" />
 </p>
 
 ---
