@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/omnifaber-banner.png" alt="OMNIFABER — Engineering Intelligence. Building What's Next." width="100%" />
+  <img src="assets/omnifaber-banner.jpg" alt="OMNIFABER — Engineering Intelligence. Building What's Next." width="100%" />
 </p>
 
 ---
